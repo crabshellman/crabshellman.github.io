@@ -3,3 +3,5 @@ Disallow: /social-representations/
 
 User-agent: *
 Allow: /
+
+Sitemap: https://jiaxingwu.com/sitemap.xml
