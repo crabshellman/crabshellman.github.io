@@ -1,2 +1,2 @@
-User-agent: Twitterbot
-Disallow: /social-representations/
+User-agent: *
+Allow: /
